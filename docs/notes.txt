@@ -1,0 +1,64 @@
+Category: Tools
+com.macoprimeventures.macocalc
+
+MacoCalc - offline scientific calculator
+
+short-
+MacoCalc: offline scientific calculator with private, on-device history.
+
+lomg
+
+MacoCalc is a modern scientific calculator designed to make everyday and advanced mathematical calculations simple, convenient and accessible.
+
+Whether you need to perform basic arithmetic or solve more advanced mathematical expressions, MacoCalc provides useful calculation tools in one clean and easy-to-use application.
+
+CALCULATOR FEATURES
+
+- Addition, subtraction, multiplication and division.
+- Percentage calculations.
+- Decimal and negative number operations.
+- Parentheses and mathematical expressions.
+- Square roots and powers.
+- Trigonometric functions: Sine, Cosine and Tangent.
+- Inverse trigonometric functions.
+- Logarithms and natural logarithms.
+- Factorials and reciprocal calculations.
+- Pi and Euler's number.
+- Degree and Radian modes.
+
+SMART CALCULATION HISTORY
+
+MacoCalc keeps a local history of completed calculations so you can revisit previous results whenever needed.
+
+- View previous calculations.
+- Reuse previous expressions.
+- Delete individual calculations.
+- Clear your entire calculation history.
+
+YOUR PRIVACY MATTERS
+
+MacoCalc is designed with privacy at its core.
+
+- No account registration required.
+- No internet connection required.
+- No personal information collection.
+- No data sharing.
+- No advertisements.
+- No analytics or tracking SDKs.
+- Calculation history stays in local application storage on your device.
+
+Your calculations are processed directly on your device. They are not uploaded to an external server or synchronised to cloud storage by MacoCalc.
+
+A CALCULATOR THAT FITS YOUR STYLE
+
+Choose between dark mode, light mode and your device's system theme. Enjoy a clean interface designed for convenient everyday use.
+
+BUILT FOR SIMPLICITY AND RELIABILITY
+
+From quick everyday calculations to scientific mathematical operations, MacoCalc brings essential calculation tools together in one application.
+
+MacoCalc is developed and maintained by MACO PRIME VENTURES LTD.
+
+Calculate with confidence. Keep your calculations on your device.
+
+MacoCalc – Simple. Smart. Private.
